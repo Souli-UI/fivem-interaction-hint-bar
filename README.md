@@ -8,7 +8,7 @@ Built with pure **HTML / CSS**, no dependencies.
 
 ## 👁️ Preview
 
-<!-- Add an in-game screenshot here -->
+<img width="7899" height="1200" alt="UINUI" src="https://github.com/user-attachments/assets/40d2df92-77e8-4f4d-818f-f2539857f21a" />
 
 ## ✨ Features
 
